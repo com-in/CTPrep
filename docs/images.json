@@ -2,11 +2,11 @@
   "schema": 1,
   "images": {
     "Windows 11": {
-      "url": "https://software.download.prss.microsoft.com/dbazure/Windows11_Client_x64_zh-cn_26300_9457.iso?t=b7606473-8338-4d88-a719-0bab55ea30c4&P1=1795960383&P2=602&P3=2&P4=hH5sgTqZCjxLnObZX22kMcbMZ%2fNuoPrk8ngQqZQnU8V2%2bT22mBM3i%2flgYAjJbxNyyGahDDC7uEIJxdSgVxU2nlfuH3rUNLaNZfnfhyIeehxoQKwcOBSPXMPBHKDnM7ak%2fncYMKGmYlT5Be1BjDahbRrQAW%2fBLyJvHRvu14KGqMA9xfEkIQtF70A4V6Dc%2fNXZHteCTftZNh2Xh%2bXgEam5%2bbCACN9o80D64X4n%2f6HZLGcmIoCAeyHxqAOxU3UcQKOhd59lXA%2bvmRDQxDqhUttrXfJB3so6EfkOVfdakBnixoI6NSIZifKRKwpHgcucqBlx53%2bFHv6Bgui9qdAfi1zgug%3d%3d",
+      "url": "https://software.download.prss.microsoft.com/dbazure/Windows11_Client_x64_zh-cn_26300_9457.iso?t=180d4c43-0f80-4626-8784-7a4ba83686c5&P1=1796068545&P2=602&P3=2&P4=HQ%2bmwOq0vZS1NkB2N9QTu0z8A0vdF6TUjcpgqr9q22p0FQEYE3LQPzziV0otH1qdRiRaHXYa21p7ZlOyc2GMQ3nL2y4DnOovCAt3SjqtM1QcVdIMsRqeBAyMeJcJxJY9SjgB%2fPDFY7Nhn%2b28LC%2fYeJcuQIBljqGMg8afv272gjxiMI6ulyDsudGC9mg8ICQNdkKjl7pmatwiG8TsDpglnYj6cmAHHqkt8jxb%2b9iO7Gf0AnFKqV0KLrhJfGOdOtX1NhBHkEu7NqJJNKRtqhQOjvjxtzo6yvE6jIwQwOw9aXmr%2f%2bn4Dt4bKz01j9gpJDNsnKB3IM%2fpaDWTwJkLp2B7%2fw%3d%3d",
       "sha256": ""
     },
     "Windows 10": {
-      "url": "https://software.download.prss.microsoft.com/dbazure/Win10_22H2_Chinese_Simplified_x64v1.iso?t=67520acd-0f7a-46b0-b880-c74fe00ad95d&P1=1795960390&P2=602&P3=2&P4=GSC1xPGbWss7pow4OQOMRsCtSg5nPjEANUFdOFiczDg33LUroFaKXdgAGA9M214a5QcET9Tpu9B4qFScfndTIz%2f2N2mkCf7EvDFlZstY5YbKE5eHvvGZMHWAZ%2bR3Ch3k51WoK1OmkfCVk3UxJk7hDHMKT%2fPWxVhxkD9QQWqZbLK47twf8MbHv8dxg8aTfIl4Izl0%2fTCeVIr5dEJPj4UEQoboCOIs%2b%2fFTrhdnYmcGFcr0qIw8QdCBHJokKrV5Vla7u6wUnN7%2fXKxluNR4GnOb8kpekN4xahaaYEt98UJIk%2f4n9grARxdjnVS9pBaiUh33%2f4fnvpcg%2f5o02I7N6v2laQ%3d%3d",
+      "url": "https://software.download.prss.microsoft.com/dbazure/Win10_22H2_Chinese_Simplified_x64v1.iso?t=3d58fd9b-c572-46d2-8df6-064ce4d00193&P1=1796068553&P2=602&P3=2&P4=xRNIv4dSqi3fPm%2byHhwQk%2fNbF93nQVfbFCxyrPELGc7LwAtEfjlpJe1N72okvIUSKJRqHFHUmtSYjWwPxFXMKPzesxdVF%2f3Yt%2boCTEMZ42vaUUgFpdUj5l6BDWf7NO7sJ4Uk3EPRIOOMvPf71c4Zfm61fMBCuyuPQd25ueq8mQ3boF5m15bkUXEBSUDcA8GKTV6m3CXuYIGZ1eaHo1SOSEKmPH71edU3Y05OOzdBN63%2fM%2fUzhJUMk%2fxdnD2Jdb7u83jVzBKvEGYBsN9i24ljapvFm%2bn36vRJT%2bhVekDCPI4PRkiuL8dc5O5o0Q2xNe1mLuYM7EpvGUvJ56nSAFH3eA%3d%3d",
       "sha256": ""
     },
     "Windows 7": {
@@ -25,6 +25,6 @@
       "source": "custom"
     }
   },
-  "updated": "2026-11-28T13:53:10Z",
+  "updated": "2026-11-29T19:55:52Z",
   "custom_updated": "2026-11-13T23:15:02Z"
 }
